@@ -1,4 +1,4 @@
-Tool Used: Power BI
+Tool Used: Power BI 
 
 
 Overview
@@ -19,6 +19,7 @@ Reels: Best performance on Fridays & Wednesdays, with December showing highest s
 Engagement Rate: Highest in April (0.18) and July (0.11), dropping significantly from Aug–Nov.
 
 Best Timing: Sundays for engagement, Fridays for shares.
+
 
 
 
